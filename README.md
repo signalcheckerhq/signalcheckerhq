@@ -2,6 +2,8 @@
 
 Crypto trading tools that check claims against real exchange prices, with fees and losses counted.
 
+> My bot sent me 552 profit emails in a year and not one about the losses. When I counted every fee, spread and funding payment, I saw where the money went. That's why every tool here counts everything. [Read the full story](https://signalcheckerhq.org/how-its-built/#story)
+
 - **Check any call:** forward a signal post (text or a screenshot) to the Telegram bot [@signalcheckerhq_bot](https://t.me/signalcheckerhq_bot) and see what really happened after fees; press 🔔 to get one message when it hits a target or the stop
 - **[Verified Calls](https://signalcheckerhq.org/verified/)** for signal channels: the bot saves every call as it's posted and checks it on real prices after fees; free public page and badge
 - **[Leverage Ceiling](https://signalcheckerhq.org/leverage-ceiling/):** one number per coin, every day: the highest leverage 99 in 100 real entries survived · [free JSON feed](https://signalcheckerhq.org/leverage-ceiling/data.json)
